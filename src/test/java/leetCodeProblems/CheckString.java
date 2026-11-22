@@ -17,6 +17,7 @@ public class CheckString {
         return true;
     }
 
+	//Local test cases
     public static void main(String[] args) {
         String s1 = "aaabbb";
         System.out.println(checkString(s1)); // Output: true
