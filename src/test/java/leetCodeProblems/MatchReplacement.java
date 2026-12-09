@@ -63,5 +63,54 @@ public class MatchReplacement {
 
         scanner.close();
     }
+	//Examples:
+	/*
+	
+	Input1
+	fool3e7bar
+	leet
+	3
+	e 3
+	t 7
+	t 8
+
+	Output1
+	true
+	-----
+	Input2
+	fooleetbar
+	f00l
+	1
+	o 0
+
+	Output2
+	false	
+	=============
+	Input1
+	s =
+	"fool3e7bar"
+	sub =
+	"leet"
+	mappings =
+	[["e","3"],["t","7"],["t","8"]]
+	Output
+	true
+	Expected
+	true
+	-----
+	Input2
+	s =
+	"fooleetbar"
+	sub =
+	"f00l"
+	mappings =
+	[["o","0"]]
+	Output
+	false
+	Expected
+	false
+	
+	*/
+	
 }
 
