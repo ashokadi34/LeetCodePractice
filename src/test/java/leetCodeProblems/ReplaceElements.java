@@ -53,4 +53,16 @@ public class ReplaceElements {
 
         scanner.close();
     }
+	
+	/*
+	Example input:
+	4
+	1 2 4 6
+	3
+	1 3
+	4 7
+	6 1
+	Expected output:
+	[3, 2, 7, 1]
+	*/
 }
