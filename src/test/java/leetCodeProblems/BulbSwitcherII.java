@@ -49,4 +49,13 @@ public class BulbSwitcherII {
 
         scanner.close();
     }
+	
+	/*
+	Sample input - output:
+	| n | presses | Output |
+	| - | ------- | ------ |
+	| 1 | 1       | 2      |
+	| 2 | 1       | 3      |
+	| 3 | 1       | 4      |
+	*/
 }
