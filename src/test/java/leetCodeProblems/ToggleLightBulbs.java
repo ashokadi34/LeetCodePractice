@@ -39,4 +39,17 @@ public class ToggleLightBulbs {
 
         scanner.close();
     }
+	
+	/*
+	Example 1 input:
+	4
+	10 30 20 10
+	Expected output: [20, 30]
+
+	Example 2 input:
+
+	2
+	100 100
+	Expected output: []
+	*/
 }
