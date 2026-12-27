@@ -27,4 +27,15 @@ public class TrafficSignalColor {
 
         scanner.close();
     }
+	
+	/*
+	Test cases input:
+	| timer | Output  |
+	| ----- | ------- |
+	| 60    | Red     |
+	| 5     | Invalid |
+	| 0     | Green   |
+	| 30    | Orange  |
+	| 91    | Invalid |
+	*/
 }
