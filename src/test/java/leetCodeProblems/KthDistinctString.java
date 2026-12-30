@@ -44,4 +44,28 @@ public class KthDistinctString {
 
         scanner.close();
     }
+	
+	/*
+	Example 1 input:
+	
+	6
+	d
+	b
+	c
+	b
+	c
+	a
+	2
+	Expected output: "a"
+	---
+	Example 2 input:
+	
+	3
+	a
+	b
+	a
+	3
+	Expected output: ""
+	*/
+	
 }
