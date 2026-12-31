@@ -32,4 +32,21 @@ public class FindCenterStarGraph {
 
         scanner.close();
     }
+	
+	/*
+	Example 1 input:
+	3
+	1 2
+	2 3
+	4 2
+	Expected output: 2
+	---
+	Example 2 input:
+	4
+	1 2
+	5 1
+	1 3
+	1 4
+	Expected output: 1
+	*/
 }
