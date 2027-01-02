@@ -39,4 +39,11 @@ public class SecondLargestDigit {
 
         scanner.close();
     }
+	
+	/*
+	Example input:
+	dfa12321afd
+	Result:
+	2
+	*/
 }
